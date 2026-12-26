@@ -4602,5 +4602,108 @@ Ezagutzen da jantzi girela
    F          G   C
 Zazpiak oihal batetik.
 `
+},
+{
+  id: 'seed-inverse-coup-de-foudre',
+  title: "L'inverse du coup de foudre",
+  artist: 'MPL',
+  note: 'Accordage standard · sans capo',
+  body: `[Verse 1]
+A                        C#m                           F#m     E
+Au début j'étais pas sûr.e, mais j'osais pas trop lui dire
+A                        C#m                          F#m     E
+Je ne savais rien de l'amour, elle essayait d'en sortir
+Bm                    E                       A
+Pour en avoir le cœur net, je revenais chaque nuit
+                    C#m                    F#m   E
+Le feu s'allumait à peine, il était tout petit
+A                    C#m                     F#m     E
+Ça me faisait de la peine, je rêvais d'un incendie
+
+[Pre-Chorus]
+D                      E                          F#m
+Mais l'amour c'est parfois l'inverse du coup de foudre
+                  E                          D
+L'amour c'est parfois l'inverse du coup de foudre
+                    E
+L'amour, c'est parfois l'inverse
+
+[Chorus]
+A         C#m            F#m                 E                     A
+J'aurais voulu qu'on me dise, parfois ça commence par des petites choses
+           C#m           F#m                E                  A
+J'aurais voulu qu'on me dise, un jour petit feu deviendra grandiose
+
+A   C#m   F#m   E
+
+[Verse 2]
+A                     C#m                     F#m     E
+On s'est donné de la place, on se trouvait amusants
+A                        C#m                            F#m     E
+Tous les soirs devant la glace quand on se brossait les dents
+Bm                    E                          A
+Deux univers qui se fondent, ça en fait des accidents
+                    C#m                                F#m
+C'est quand on ne cherchait plus à savoir quand ça viendrait,
+                        E
+qu'on est vraiment devenus des amoureux, des vrais
+
+[Pre-chorus]
+D                      E                          F#m
+Mais l'amour c'est parfois l'inverse du coup de foudre
+                  E                          D
+L'amour c'est parfois l'inverse du coup de foudre
+                    E
+L'amour, c'est parfois l'inverse
+
+[Chorus]
+A         C#m            F#m                 E                     A
+J'aurais voulu qu'on me dise, parfois ça commence par des petites choses
+           C#m           F#m                E                  A
+J'aurais voulu qu'on me dise, un jour petit feu deviendra grandiose
+
+A   C#m   F#m
+
+               E                  A    C#m  F#m  E
+Un jour petit feu deviendra grandiose
+
+[Verse 3]
+A                     C#m                          F#m
+Si c'est toujours sous l'orage que tu essayes de danser
+                    E              A
+Désespéré.e que la foudre t'ait oublié.e
+                        C#m                         F#m
+Si tu restes seul.e sur terre, tu pourrais chercher un peu
+                     E                      D   E
+Loin du fracas des éclairs, sous les ciels bleu
+
+[Chorus]
+A        C#m            F#m                E                       A
+J'aurais voulu qu'on me dise, parfois ça commence par des petites choses
+         C#m            F#m
+J'aurais voulu qu'on me dise, ...
+               E                A
+Un jour petit feu deviendra grandiose...
+   C#m
+Grandiose
+          F#m
+Qu'on me dise
+               E                  A
+Un jour, petit feu deviendra grandiose
+   C#m
+Grandiose
+          F#m
+Qu'on me dise
+               E                  A
+Un jour, petit feu deviendra grandiose
+   C#m
+Grandiose
+
+[Outro]
+    F#m         E          A
+Grandiose, grandiose, grandiose,
+     C#m        F#m    E   A
+Grandiose, grandiose
+`
 }
 ];
